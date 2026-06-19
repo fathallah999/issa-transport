@@ -1,0 +1,110 @@
+:root{
+  --blue-600:#0b63d5;
+  --blue-700:#0954b3;
+  --black:#0b0b0f;
+  --muted:#6b7280;
+  --bg:#f7f9fc;
+  --glass: rgba(255,255,255,0.06);
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins, Cairo, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;margin:0;color:var(--black);background:var(--bg);}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{position:sticky;top:0;background:linear-gradient(90deg, rgba(11,99,213,0.06), rgba(11,84,179,0.04));backdrop-filter:blur(6px);z-index:60;border-bottom:1px solid rgba(11,11,15,0.04)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:700;color:var(--black);text-decoration:none;font-size:1.1rem}
+.logo .ar{display:block;font-family:Cairo;font-weight:600;font-size:0.85rem;color:var(--muted)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:20px}
+.nav a{color:var(--black);text-decoration:none;padding:8px 10px;border-radius:8px;transition:all .2s}
+.nav a:hover{background:rgba(11,99,213,0.08);color:var(--blue-700)}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid transparent;font-weight:600}
+.btn .fa-solid,.btn .fa-brands{font-size:0.95rem}
+.btn-call{background:linear-gradient(90deg,var(--blue-600),var(--blue-700));color:#fff}
+.btn.primary{background:linear-gradient(90deg,var(--blue-600),var(--blue-700));color:#fff}
+.btn.ghost{background:transparent;border:1px solid rgba(11,11,15,0.06)}
+.btn.whatsapp{background:#25d366;color:#fff;border-radius:8px;padding:8px 12px}
+.burger{display:none;background:transparent;border:0;font-size:1.1rem}
+
+/* Hero */
+.hero{position:relative;min-height:72vh;display:flex;align-items:center;color:#fff}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(180deg, rgba(3,20,56,0.55), rgba(3,20,56,0.25)),url('WhatsApp%20Image%202026-06-19%20at%2011.33.33.jpeg');background-size:cover;background-position:center;filter:contrast(1.05) saturate(1.02);}
+.hero-inner{position:relative;padding:80px 0}
+.hero-content{max-width:740px;padding:40px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px}
+.headline{font-size:2rem;margin:0 0 12px;letter-spacing:-0.4px}
+.subhead{font-family:Cairo;margin:0 0 20px;opacity:.95}
+.cta{display:flex;gap:12px}
+
+/* Sections */
+.section{padding:64px 0}
+.section-title{font-size:1.4rem;margin:0 0 8px}
+.section-sub{color:var(--muted);margin-bottom:24px}
+
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(11,11,15,0.06);display:flex;flex-direction:column;gap:12px;align-items:flex-start;transition:transform .25s,box-shadow .25s}
+.card i{color:var(--blue-600)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,11,15,0.08)}
+
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-image img{width:100%;height:auto;border-radius:12px;box-shadow:0 12px 30px rgba(11,11,15,0.06);display:block}
+.lead{color:var(--muted)}
+.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.stat{background:#fff;padding:18px;border-radius:12px;text-align:center;box-shadow:0 6px 18px rgba(11,11,15,0.04)}
+.stat h3{margin:0;color:var(--blue-700);font-size:1.3rem}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.gallery-item img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;display:block;transition:transform .3s}
+.gallery-item img:hover{transform:scale(1.03)}
+
+.testimonials-slider{position:relative;min-height:140px}
+.testimonial{display:none;background:#fff;padding:22px;border-radius:12px;box-shadow:0 8px 24px rgba(11,11,15,0.05)}
+.testimonial.active{display:block}
+.testimonial footer{margin-top:12px;color:var(--muted);font-weight:600}
+
+.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-card{background:linear-gradient(180deg, #fff, #fbfdff);padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(11,11,15,0.04)}
+.contact-list{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:8px}
+.contact-list li{color:var(--muted)}
+.contact-form{background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(11,11,15,0.04);display:flex;flex-direction:column;gap:12px}
+.contact-form input,.contact-form textarea{padding:10px;border-radius:8px;border:1px solid rgba(11,11,15,0.06);font-size:0.95rem}
+.form-actions{display:flex;gap:10px}
+
+/* Footer */
+.site-footer{margin-top:40px;background:linear-gradient(180deg,#fff,#f6f9ff);padding:28px 0;color:var(--muted)}
+.footer-inner{display:flex;gap:20px;justify-content:space-between}
+.footer-col h4{margin:0 0 8px}
+.socials a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:rgba(11,11,15,0.03);margin-right:8px;color:var(--blue-700)}
+.copyright{text-align:center;padding:14px 0;color:var(--muted);font-size:0.9rem}
+
+/* Responsive */
+@media (max-width:980px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .about-inner{grid-template-columns:1fr}
+  .contact-inner{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .nav{display:none}
+  /* Mobile nav: show when toggled */
+  .nav{display:none}
+  .nav.open{display:block;position:absolute;top:64px;left:0;right:0;background:linear-gradient(180deg,#fff,#fbfdff);padding:12px 20px;border-bottom:1px solid rgba(11,11,15,0.06);box-shadow:0 8px 30px rgba(11,11,15,0.04)}
+  .nav.open ul{flex-direction:column;gap:6px}
+  .burger{display:block}
+  .hero-inner{padding:48px 0}
+  .hero{min-height:56vh}
+  .hero-content{padding:20px;background:rgba(0,0,0,0.38)}
+  .hero-content .headline, .hero-content .subhead{color:#fff}
+  .services-grid{grid-template-columns:1fr}
+  .gallery-item img{height:160px}
+  .footer-inner{flex-direction:column}
+}
+
+/* Arabic helpers */
+.ar{direction:rtl;font-family:Cairo;}
+
+/* subtle entrance */
+.card, .contact-card, .contact-form, .stat, .testimonial{opacity:0;transform:translateY(12px);transition:opacity .6s ease, transform .6s ease}
+.in-view{opacity:1;transform:none}
